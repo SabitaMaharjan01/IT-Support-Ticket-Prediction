@@ -187,5 +187,5 @@ Detailed project methodology, data analysis, model evaluation, visualizations, a
 
 ## Author
 
-**[Your Name]**
+Sabita Maharjan ☺️
 
