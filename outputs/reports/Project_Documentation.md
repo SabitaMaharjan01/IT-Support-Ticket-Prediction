@@ -354,6 +354,12 @@ Macro F1-score was particularly useful because the dataset contained an imbalanc
 | Logistic Regression | 99.96% | 99.94% |
 | Decision Tree | 99.98% | 99.97% |
 | Random Forest | 99.97% | 99.78% |
+### Model Performance Visualization
+
+The following chart compares the accuracy and Macro F1-scores
+of the three classification models.
+
+![Model Performance Comparison](../charts/model_comparison.png)
 
 ### 7.3 Cross-Validation Results
 
