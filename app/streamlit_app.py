@@ -67,11 +67,10 @@ ci_subcat = st.text_input(
 
 st.subheader("Ticket Opening Information")
 
-open_year = st.number_input(
+open_year = st.selectbox(
     "Opening Year",
-    min_value=2012,
-    max_value=2026,
-    value=2026
+    options=[2012, 2013, 2014],
+    index=2
 )
 
 open_month = st.selectbox(
